@@ -1,0 +1,9 @@
+# Local Studio places and locks
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Local secrets
+.env
+.env.*
